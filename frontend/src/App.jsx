@@ -62,11 +62,11 @@ function Layout() {
           fontSize: '11px',
           marginLeft: '4px',
         }}>
-          Beta
+          AI-Powered Conversational Form Builder
         </span>
         <div style={{ flex: 1 }} />
         <span style={{ fontSize: '12px', color: 'var(--text-muted)' }}>
-          Powered by Claude
+          
         </span>
       </div>
 

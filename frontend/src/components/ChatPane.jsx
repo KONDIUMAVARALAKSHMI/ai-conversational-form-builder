@@ -180,7 +180,7 @@ export default function ChatPane() {
             fontSize: '12px',
           }}
         >
-          New Chat
+          New Form
         </button>
       </div>
 

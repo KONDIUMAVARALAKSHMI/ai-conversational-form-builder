@@ -2,17 +2,17 @@ import React, { createContext, useContext, useState, useCallback } from 'react';
 import { generateForm } from '../utils/api';
 import { computeSchemaDiff } from '../utils/diff';
 
-const AppContext = createContext(null);
+const WELCOME_MESSAGE = {
+  id: 'welcome',
+  role: 'assistant',
+  type: 'text',
+  content:
+    "Hi! I'm **FormCraft AI**. Describe the form you need and I'll build it instantly.\n\nTry examples:\n\n• *\"Job application with experience and skills\"*\n• *\"Newsletter signup with conditional frequency\"*\n• *\"Patient intake form for a clinic\"*\n• *\"Contact form with name, email, and message\"*",
+};
 
+const AppContext = createContext(null);
 export function AppProvider({ children }) {
-  const [messages, setMessages] = useState([
-    {
-      id: 'welcome',
-      role: 'assistant',
-      type: 'text',
-      content: "Hi! I'm **FormCraft AI**. Describe the form you need and I'll build it in real-time. Try something like:\n\n• *\"A job application form with name, email, experience, and a cover letter\"*\n• *\"A newsletter signup with conditional email frequency\"*\n• *\"A patient intake form for a medical clinic\"*",
-    }
-  ]);
+  const [messages, setMessages] = useState([WELCOME_MESSAGE]);
   const [conversationId, setConversationId] = useState(null);
   const [currentSchema, setCurrentSchema] = useState(null);
   const [previousSchema, setPreviousSchema] = useState(null);
@@ -73,12 +73,7 @@ export function AppProvider({ children }) {
   }, [conversationId, currentSchema]);
 
   const resetConversation = useCallback(() => {
-    setMessages([{
-      id: 'welcome',
-      role: 'assistant',
-      type: 'text',
-      content: "Hi! I'm **FormCraft AI**. Describe the form you need and I'll build it in real-time.",
-    }]);
+  setMessages([WELCOME_MESSAGE]);
     setConversationId(null);
     setCurrentSchema(null);
     setPreviousSchema(null);
