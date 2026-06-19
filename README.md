@@ -1,5 +1,20 @@
 # FormCraft AI — Conversational Form Builder
 
+
+## Screenshots
+
+### Home Screen
+
+![Home Screen](screenshots/home-screen.png)
+
+### AI Generated Form
+
+![Generated Form](screenshots/generated-form.png)
+
+### Schema Version Diff
+
+![Schema Diff](screenshots/schema-diff.png)
+
 An AI-powered full-stack application that lets users describe forms in natural language and instantly see them rendered in real-time. Built with **React + Node.js**, powered by **Google Gemini** (or Anthropic Claude), and containerized with **Docker**.
 
 ---
