@@ -1,5 +1,6 @@
 # FormCraft AI — Conversational Form Builder
 
+An AI-powered full-stack application that lets users describe forms in natural language and instantly see them rendered in real-time. Built with **React + Node.js**, powered by **Google Gemini** (or Anthropic Claude), and containerized with **Docker**.
 
 ## Screenshots
 
@@ -14,8 +15,6 @@
 ### Schema Version Diff
 
 ![Schema Diff](screenshots/schema-diff.png)
-
-An AI-powered full-stack application that lets users describe forms in natural language and instantly see them rendered in real-time. Built with **React + Node.js**, powered by **Google Gemini** (or Anthropic Claude), and containerized with **Docker**.
 
 ---
 
